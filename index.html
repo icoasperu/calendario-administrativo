@@ -1,0 +1,152 @@
+<!DOCTYPE html>
+<html lang="es">
+
+<head>
+
+    <meta charset="UTF-8">
+
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>Calendario Administrativo</title>
+
+    <link rel="stylesheet" href="styles/style.css">
+
+</head>
+
+<body>
+
+<div id="app">
+
+    <aside id="sidebar">
+
+        <h2>📅 Calendario Administrativo</h2>
+
+        <div id="selectedDate">
+
+            Seleccione un día
+
+        </div>
+
+        <div id="dayEvents">
+
+            No hay un día seleccionado.
+
+        </div>
+
+    </aside>
+
+    <main>
+
+       <header>
+
+    <button id="prevMonth">◀</button>
+
+    <h1 id="monthTitle"></h1>
+
+    <button id="nextMonth">▶</button>
+
+    <button id="newEvent">+ Nuevo Evento</button>
+
+</header>
+
+<div id="weekdays">
+
+    <div>Lun</div>
+    <div>Mar</div>
+    <div>Mié</div>
+    <div>Jue</div>
+    <div>Vie</div>
+    <div>Sáb</div>
+    <div>Dom</div>
+
+</div>
+
+<div id="calendar"></div>
+
+    </main>
+
+</div>
+
+<div id="dayModal" class="hidden">
+
+    <div class="modal">
+
+        <div class="modal-header">
+
+            <h2 id="modalTitle"></h2>
+
+            <button id="closeModal">✖</button>
+
+        </div>
+
+        <div id="modalEvents"></div>
+
+    </div>
+
+</div>
+
+<div id="eventEditor" class="hidden">
+
+<div class="modal">
+
+<h2 id="editorTitle">Nuevo Evento</h2>
+
+<input id="evDate" type="date">
+
+<br><br>
+
+<input id="evTime" type="time">
+
+<br><br>
+
+<input id="evTitle" type="text" placeholder="Título">
+
+<br><br>
+
+<select id="evCategory">
+
+<option>RRHH</option>
+
+<option>Administración</option>
+
+<option>Contabilidad</option>
+
+<option>Operaciones</option>
+
+<option>Legal</option>
+
+</select>
+
+<br><br>
+
+<label>
+
+<input id="evReminder" type="checkbox">
+
+Recordatorio
+
+</label>
+
+<br><br>
+
+<button id="saveEvent">
+
+Guardar
+
+</button>
+
+<button id="cancelEvent">
+
+Cancelar
+
+</button>
+
+</div>
+
+</div>
+
+<script src="src/app.js"></script>
+
+</body>
+
+</html>
